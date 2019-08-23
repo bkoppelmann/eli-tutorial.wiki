@@ -55,3 +55,14 @@ Program: "define i32 @@main() {\n"
 
 @}
 ```
+Introduction to Attributes (draw AST)
+```
+@O@<codegen.lido@>@{
+    ATTR code: PTGNode;
+
+    RULE: program ::= statements COMPUTE
+        program.code = PTGProgram("empty");
+        PTGOut(program.code);
+    END;
+@}
+```
