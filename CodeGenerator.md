@@ -98,3 +98,35 @@ Assignment: "%" $1 string " = alloca i32\n"
 Empty: "\n"
 @}
 ```
+Use stringtable/integer values for codegen
+```
+@O@<codegen.gla@>@{
+    identifier: $[a-zA-Z] [mkstr]
+    integer: $[0-9]+ [mkint]
+@}
+
+
+@O@<codegen.lido@>@{
+    ATTR code: PTGNode;
+
+    RULE: program ::= statements COMPUTE
+        program.code = PTGProgram("empty");
+        PTGOut(program.code);
+    END;
+
+    RULE: statement ::= identifier '=' integer ';' COMPUTE
+        statement.code = PTGAssignment(StringTable(identifier), integer);
+        PTGOut(statement.code);
+    END;
+
+    RULE: statement ::= ';' COMPUTE
+        statement.code = PTGEmpty();
+        PTGOut(statement.code);
+    END;
+
+@}
+
+@O@<codegen.specs@>==@{
+$/Tech/Strings.specs
+@}
+```
