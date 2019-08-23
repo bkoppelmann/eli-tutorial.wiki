@@ -16,3 +16,40 @@ define i32 @main() {
 }
 ```
 # 2) How to do it
+@p maximum_input_line_length = infinity
+
+@O@<codegen.con@>==@{
+    program
+      : statements
+      .
+
+    statements
+      : statements statement
+      | statement
+      .
+
+    statement
+      : identifier '=' integer ';'
+      / ';'
+      .
+@}
+
+@O@<codegen.gla@>@{
+    identifier: $[a-zA-Z]
+    integer: $[0-9]+
+@}
+
+
+@O@<codegen.lido@>@{
+    RULE: program ::= statements COMPUTE
+        PTGOut(PTGProgram("empty"));
+    END;
+@}
+
+@O@<codegen.ptg@>==@{
+
+Program: "define i32 @@main() {\n"
+            $1 string
+         "\nret i32 0\n }"
+
+@}
