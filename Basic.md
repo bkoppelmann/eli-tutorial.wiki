@@ -1,6 +1,11 @@
 Basic Example
 # 1) Goal 
 Create a simple parser for a simple programing language.
+```
+a = 3;
+b = 1;
+;
+```
 
 # 2) How to do it
 ```
