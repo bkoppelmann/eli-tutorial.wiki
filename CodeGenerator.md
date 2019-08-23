@@ -16,6 +16,7 @@ define i32 @main() {
 }
 ```
 # 2) How to do it
+```
 @p maximum_input_line_length = infinity
 
 @O@<codegen.con@>==@{
@@ -53,3 +54,4 @@ Program: "define i32 @@main() {\n"
          "\nret i32 0\n }"
 
 @}
+```
