@@ -1,4 +1,8 @@
 Basic Example
+# 1) Goal 
+Create a simple parser for a simple programing language.
+
+# 2) How to do it
 ```
 @p maximum_input_line_length = infinity
 
