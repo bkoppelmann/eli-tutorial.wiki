@@ -130,3 +130,41 @@ Use stringtable/integer values for codegen
 $/Tech/Strings.specs
 @}
 ```
+CodeGen in correct order
+```
+@O@<codegen.lido@>@{
+    ATTR code: PTGNode;
+
+    RULE: program ::= statements COMPUTE
+        program.code = PTGProgram(statements.code);
+        PTGOut(program.code);
+    END;
+
+    RULE: statements ::= statements statement COMPUTE
+        statements[1].code = PTGCodeUnion(statements[2].code, statement.code);
+    END;
+
+    RULE: statements ::= statement COMPUTE
+        statements.code = statement.code;
+    END;
+
+    RULE: statement ::= identifier '=' integer ';' COMPUTE
+        statement.code = PTGAssignment(StringTable(identifier), integer);
+    END;
+
+    RULE: statement ::= ';' COMPUTE
+        statement.code = PTGEmpty();
+    END;
+@}
+@O@<codegen.ptg@>==@{
+
+Program: "define i32 @@main() {\n"
+            $1
+         "\nret i32 0\n}"
+Assignment: "%" $1 string " = alloca i32\n"
+            "store i32 " $2 int ", i32* %" $1 string "\n"
+Empty: "\n"
+
+CodeUnion: $1 $2
+@}
+```
