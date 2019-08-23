@@ -66,3 +66,35 @@ Introduction to Attributes (draw AST)
     END;
 @}
 ```
+PTGOut for statements (Leave empty statement rule out for common error)
+```
+@O@<codegen.lido@>@{
+    ATTR code: PTGNode;
+
+    RULE: program ::= statements COMPUTE
+        program.code = PTGProgram("empty");
+        PTGOut(program.code);
+    END;
+
+    RULE: statement ::= identifier '=' integer ';' COMPUTE
+        statement.code = PTGAssignment("a", 5);
+        PTGOut(statement.code);
+    END;
+
+    RULE: statement ::= ';' COMPUTE
+        statement.code = PTGEmpty();
+        PTGOut(statement.code);
+    END;
+
+@}
+
+@O@<codegen.ptg@>==@{
+
+Program: "define i32 @@main() {\n"
+            $1 string
+         "\nret i32 0\n }"
+Assignment: "%" $1 string " = alloca i32\n"
+            "store i32 " $2 int "i32* %" $1 string "\n"
+Empty: "\n"
+@}
+```
