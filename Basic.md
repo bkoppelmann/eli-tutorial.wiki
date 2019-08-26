@@ -1,34 +1,8 @@
-Basic Example
-# 1) Goal 
-Create a simple parser for a simple programing language.
-```
-a = 3;
-b = 1;
-;
-```
+Basic Tutorial
+# Goal
+We want to create an compiler that translates a tiny subset language of C (tinyC) to LLVM IR using the ELI compiler framework. We show you how to create such a compiler in a step by step manner. We start with the most basic subset of tinyC and successively enhance the language as our compiler grows, until we reach tinyC. From there on you know everything about ELI to create compiler for your favorite language. Of course you could enhance tinyC to full fledged C.
 
-# 2) How to do it
-```
-@p maximum_input_line_length = infinity
-
-@O@<basic.con@>==@{
-    program
-      : statement+
-      .
-
-    statement
-      : identifier '=' integer ';'
-      / ';'
-      .
-@}
-
-@O@<basic.gla@>@{
-    identifier: $[a-zA-Z]
-    integer: $[0-9]+
-@}
-```
-Create parser:
-```
-eli -> basic.fw:exe > .
-```
-```
+## Lexing/Parsing
+- [Tutorial 01](Basic-Step-01)
+## Code Generation
+- [Tutorial 02](Basic-Step-02)
