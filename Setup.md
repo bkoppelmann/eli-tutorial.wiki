@@ -34,3 +34,4 @@ which should invoke the ELI shell:
 Eli Version 4.8.1 (? for help, ^D to exit)
 -> 
 ```
+You can quit it by pressing CTRL-D
