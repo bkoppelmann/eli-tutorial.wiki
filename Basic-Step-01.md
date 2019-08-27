@@ -14,7 +14,7 @@ We want to create a Lexer/Parser using ELI for this restricted language.
 # How to do it
 
 ## FunnelWeb
-Eli uses [FunnelWeb](http://ross.net/funnelweb/) to express [literate programming](https://en.wikipedia.org/wiki/Literate_programming). However, for our purposes you can see each file as a definition for many different files. For example:
+Eli uses [FunnelWeb](http://ross.net/funnelweb/) to express [literate programming](https://en.wikipedia.org/wiki/Literate_programming). However, for our purposes you can see each file as a definition for many different files. For example if `top.fw` contains:
 ```
 @O@<example.file>==@{
 This is an example file.
@@ -23,7 +23,7 @@ This is an example file.
 Other text.
 }
 ```
-will create two files called `example.file` with the content `"This is an example file".` and `other.txt` with the content `"Other text"`. 
+then ELI will create two files called `example.file` with the content `"This is an example file".` and `other.txt` with the content `"Other text"`. 
 
 ## Used file types
 For our first ELI compiler we care about two file type `*.con` for the concrete grammar defining the parser and `*.gla` for the lexer.
