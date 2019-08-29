@@ -73,7 +73,8 @@ Eli Version 4.8.1 (? for help, ^D to exit)
     Unprocessed warning and error messages.
 
 #### :help  
-    Executable for browsing Warning and error messages of a derivation. Messages contain references to documentation. Example:
+    Executable for browsing Warning and error messages of a derivation. Messages  
+    contain references to documentation. Example:
 ```
 Eli Version 4.8.1 (? for help, ^D to exit)
 -> myCompiler.fw :exe :help
