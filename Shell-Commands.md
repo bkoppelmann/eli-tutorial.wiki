@@ -1,10 +1,18 @@
 # Compiler Generation
 
 #### :exe
-    Executable file containing the generated processor.
+    Executable file containing the generated processor. Example:
+```
+Eli Version 4.8.1 (? for help, ^D to exit)
+-> myCompiler.fw :exe > myCompiler.exe
+```
 
 #### :source  
-    File-List with all source and include files making up the processor.
+    File-List with all source and include files making up the processor. Example:
+```
+Eli Version 4.8.1 (? for help, ^D to exit)
+-> myCompiler.fw :source > src-folder/
+```
 
 #### :allspecs  
     File-List with all files defining a processor.
@@ -65,11 +73,19 @@
     Unprocessed warning and error messages.
 
 #### :help  
-    Executable for browsing Warning and error messages of a derivation. Messages contain references to documentation.
+    Executable for browsing Warning and error messages of a derivation. Messages contain references to documentation. Example:
+```
+Eli Version 4.8.1 (? for help, ^D to exit)
+-> myCompiler.fw :exe :help
+```
 
 #### :parsable  
     File containing verification protocol of the parsability of the parsing grammar (LALR(1)).
+```
+Eli Version 4.8.1 (? for help, ^D to exit)
+-> myCompiler.fw :parsable > parsable.results
 
+```
 #### :showFe, :showMe  
     File-List with 3 files containing information about the Lido specifications.
 
