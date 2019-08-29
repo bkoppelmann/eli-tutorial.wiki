@@ -25,8 +25,8 @@ Other text.
 ```
 then ELI will create two files called `example.file` with the content `"This is an example file".` and `other.txt` with the content `"Other text"`. 
 
-## Used file types
-For our first ELI compiler we care about two file type `*.con` for the concrete grammar defining the parser and `*.gla` for the lexer.
+## Used [file types](File-Types)
+For our first ELI compiler we care about two file type `*.con` for the concrete grammar defining the parser and `*.gla` for the lexer. 
 
 # Concrete Grammar
 
