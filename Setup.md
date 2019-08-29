@@ -11,7 +11,7 @@ We highly recommend to create a local install folder e.g. `~/eli/install/`. Navi
 $ ./configure --prefix=/path/to/install/folder/
 $ make -j4
 ```
-During the build of ELI a ncurses window should appear. Don't worry, just follow its instructions. If it build successfully type:
+During the build of ELI a ncurses window should appear. Don't worry, just follow its instructions. Once it  has been build successfully, type:
 ```
 $ make install
 ```
