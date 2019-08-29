@@ -2,8 +2,9 @@
 We restrict our tinyC language as follows: 
 * Only assignments are allowed 
 * All identifiers are predefined using a single character letter
-* We can only assign integer literals to variables
-A valid program might be:
+* We can only assign integer literals to variables.  
+
+One valid program is:
 ```
 a = 3;
 b = 1;
