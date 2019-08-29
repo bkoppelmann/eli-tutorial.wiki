@@ -6,8 +6,7 @@ $ git clone https://git.code.sf.net/p/eli-project/eli eli-project-eli
 ```
 
 # Compiling ELI
-We highly recommend to create a local install folder e.g. ~/eli/install/
-No navigate to the cloned 'eli-project-eli/' folder and run:
+We highly recommend to create a local install folder e.g. `~/eli/install/`. Navigate to the cloned 'eli-project-eli/' folder and run:
 ```
 $ ./configure --prefix=/path/to/install/folder/
 $ make -j4
