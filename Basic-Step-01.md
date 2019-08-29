@@ -76,7 +76,8 @@ echo 'a=5;' | ./basic.fw.exe
 ```
 When we run it nothing happens. This means the program was successfully recognized. If you remove the ; and run it again, you will see a syntax error. 
 
-## Complete Code
+## [Complete Code](https://github.com/bkoppelmann/eli-tutorial/blob/master/basic/01/basic.fw)
+Note, the first line is a FunnelWeb macro that allows line in the file to have any length. Per default the length is 80 characters.
 ```
 @p maximum_input_line_length = infinity
 
