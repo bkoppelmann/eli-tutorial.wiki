@@ -67,13 +67,13 @@
     Seq: $ $
     List: $ ",\n\t" $
 ```
-##.pdl
+## .pdl
     A property definition language:
 ```
     code : mytype; "kcode.h"
     size : int;
 ```
-.oil
+## .oil
     A description of operator overloading:
 ```
     OPER iAdd(integer, integer): integer;
@@ -81,13 +81,13 @@
     INDICATION Plus: iAdd, rAdd, sUnion;
     COERCION Float(integer): real;
 ```
-.clp
+## .clp
     A description of command line arguments for the generated processor:
 ```
     speed "-s" int 
     "-s determines steps per second";
 ```
-.fw
+## .fw
     Combines a collection of strongly-coupled specifications with documentation describing their relationships:
 ```
     @O@<c.ptg@>@{
@@ -97,10 +97,10 @@
     SYMBOL Entity INHERITS IdPtg END;
     @}
 ```
-.delit
+## .delit
     Specifies literals appearing in a type-`con' file that are to be recognized by special routines.
 
-.gnrc
+## .gnrc
     Defines a generic specification module. 
 
 [Source](http://eli-project.sourceforge.net/elionline/EliRefCard_2.html#SEC8)
